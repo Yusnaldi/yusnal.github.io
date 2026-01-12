@@ -1,0 +1,97 @@
+<section
+  id="contact"
+  class="py-32 bg-gradient-to-b from-gray-100 to-gray-200 font-sans"
+>
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- HEADER -->
+    <div class="mb-20 text-center max-w-2xl mx-auto">
+      <p class="text-sm tracking-widest uppercase text-gray-500 mb-4">
+        Contact
+      </p>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">
+        Let’s Get In Touch
+      </h2>
+      <p class="mt-4 text-gray-600">
+        Kirim pesan melalui form di bawah ini, pesan akan langsung masuk ke email saya.
+      </p>
+    </div>
+
+    <!-- FORM -->
+    <div class="w-full">
+      <div class="bg-white rounded-3xl shadow-xl p-10 md:p-14 w-full">
+
+        <form
+          id="contactForm"
+          action="https://formspree.io/f/xvzzoovd"
+          method="POST"
+          class="space-y-6 w-full"
+        >
+
+          <!-- NAME -->
+          <div class="w-full">
+            <label class="block text-sm font-medium text-gray-700 mb-2">
+              Nama
+            </label>
+            <input
+              type="text"
+              name="name"
+              required
+              placeholder="Nama lengkap"
+              class="input"
+            />
+          </div>
+
+          <!-- EMAIL -->
+          <div class="w-full">
+            <label class="block text-sm font-medium text-gray-700 mb-2">
+              Email
+            </label>
+            <input
+              type="email"
+              name="email"
+              required
+              placeholder="email@example.com"
+              class="input"
+            />
+          </div>
+
+          <!-- MESSAGE -->
+          <div class="w-full">
+            <label class="block text-sm font-medium text-gray-700 mb-2">
+              Pesan
+            </label>
+            <textarea
+              name="message"
+              rows="5"
+              required
+              placeholder="Tulis pesan kamu..."
+              class="input resize-none"
+            ></textarea>
+          </div>
+
+          <!-- STATUS -->
+          <p id="formStatus" class="text-sm"></p>
+
+          <!-- BUTTON -->
+          <button
+            id="submitBtn"
+            type="submit"
+            class="w-full py-4 rounded-xl bg-black text-white font-semibold
+            flex items-center justify-center gap-3
+            hover:bg-gray-900 transition disabled:opacity-60"
+          >
+            <span id="btnText">Kirim Pesan</span>
+            <span
+              id="loadingSpinner"
+              class="hidden w-5 h-5 border-2 border-white/50 border-t-white rounded-full animate-spin"
+            ></span>
+          </button>
+
+        </form>
+      </div>
+    </div>
+  </div>
+
+  
+</section>
